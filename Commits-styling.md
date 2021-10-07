@@ -1,4 +1,4 @@
-Welcome to the data-analysis-t-test-correlation wiki!
+Welcome to the data-analysis-t-test-correlation wiki!<br>
 Commits must be use this styling before the message
 - [ ] :bug: Bugfix
 - [ ] :sparkles: Feature
