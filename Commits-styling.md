@@ -1,5 +1,5 @@
 Welcome to the data-analysis-t-test-correlation wiki!
-
+Commits must be use this styling before the message
 - [ ] :bug: Bugfix
 - [ ] :sparkles: Feature
 - [ ] :lipstick: :art: Code style update (formatting, renaming)
